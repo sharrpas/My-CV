@@ -1,263 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-    <title id="page-title">Sina Fathi - CV</title>
-
-    <!-- icon title -->
-    <link rel="icon" href="images/sin.svg" type="image/icon">
-
-    <!-- css file -->
-    <link rel="stylesheet" href="css/style.css"/>
-    <link rel="stylesheet" href="css/skins/color-1.css"/>
-    <link rel="stylesheet" href="css/style-switcher.css"/>
-    <link rel="stylesheet" href="css/print-a4.css" media="print"/>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"/>
-
-    <!-- style switcher -->
-    <link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled/>
-    <link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled/>
-    <link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled/>
-    <link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled/>
-    <link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sina Fathi — CV</title>
+  <meta name="description" content="Sina Fathi — Backend Engineer, DevOps and AI-augmented development.">
+  <link rel="icon" href="images/sin.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
+<body>
 
-<body class="dark">
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#home" class="brand"><span class="brand-mark">S</span><span id="brandName">Sina Fathi</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#ai">AI</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button>
+      <button class="btn btn-sm" onclick="window.print()"><i class="fa-solid fa-download"></i><span>PDF</span></button>
+    </div>
+  </div>
+</header>
 
-<!-- modal -->
-<div class="modal hide" id="modal" onclick="modal()">
-    <div class="modal-container">
-        <div class="modal-body">
-            <div class="modal-img">
-                <img src="" id="image_modal" alt=""/>
-            </div>
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow" id="heroTitle"></p>
+        <h1>Hi, I'm <span class="accent" id="heroName"></span></h1>
+        <p class="roles" id="heroRoles"></p>
+        <p class="lead" id="heroIntro"></p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn"><i class="fa-solid fa-paper-plane"></i> Contact me</a>
+          <a id="heroGithub" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
         </div>
+        <dl class="stats" id="heroStats"></dl>
+      </div>
+      <div class="hero-photo"><img id="heroPhoto" alt="Portrait of Sina Fathi"></div>
     </div>
-</div>
+  </section>
 
-
-<!-- container -->
-<div class="main-container">
-    <!-- aside -->
-    <div class="aside">
-        <div class="logo">
-            <a href=""><span id="logoInitial">S</span>ina</a>
-        </div>
-        <div class="nav-toggler">
-            <span></span>
-        </div>
-        <ul class="nav" id="navigation">
-            <!-- Dynamically generated -->
-        </ul>
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>01</span> About</h2>
+      <div class="about-grid">
+        <p class="about-text" id="aboutText"></p>
+        <ul class="facts card" id="aboutFacts"></ul>
+      </div>
     </div>
+  </section>
 
-    <!-- main -->
-    <div class="main-content">
-        <!--start Home -->
-        <section class="home section active" id="home">
-            <div class="container">
-                <div class="row">
-                    <div class="home-info padd-15">
-                        <h3 class="hello">
-                            Hello, I'm <span class="name" id="personName">Sina Fathi</span>
-                        </h3>
-                        <h3 class="my-profession">
-                            I' m a <span class="typing"></span>
-                        </h3>
-                        <p id="intro">
-                            I am a Laravel developer with 6 years of experience using PHP and Laravel...
-                        </p>
-                        <a href="#about" class="btn hire-me">Hire Me</a>
-                    </div>
-                    <div class="home-img padd-15">
-                        <img src="images/me2.png" alt="" id="profileImage"/>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--end Home -->
-
-        <!--start About -->
-        <section class="section about" id="about">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title padd-15">
-                        <h2>About Me</h2>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="about-content padd-15">
-                        <div class="row">
-                            <div class="about-text padd-15">
-                                <h3>I'm <span id="aboutName">Sina Fathi</span> <span id="aboutTitle">Web Developer</span></h3>
-                                <p id="aboutText">
-                                    I am a Laravel developer with 6 years of experience...
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="row" style="justify-content: space-around;">
-                            <div class="personal-info padd-15">
-                                <div class="row" id="personalInfoGrid">
-                                    <!-- Dynamically generated -->
-                                </div>
-                                <div class="row">
-                                    <div class="buttons padd-15">
-                                        <a href="#contact" class="btn hire-me">Hire Me</a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills padd-15">
-                                <div class="row" id="skillsContainer">
-                                    <!-- Dynamically generated -->
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="">
-                            <div class="education padd-15">
-                                <h3 class="title">WORK EXPERIENCE</h3>
-                                <div class="row">
-                                    <div class="timeline-box padd-15">
-                                        <div class="timeline shadow-dark" id="workExperienceTimeline">
-                                            <!-- Dynamically generated -->
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="">
-                            <div class="education padd-15">
-                                <h3 class="title">EDUCATION AND TRAINING</h3>
-                                <div class="row">
-                                    <div class="timeline-box padd-15">
-                                        <div class="timeline shadow-dark" id="educationTimeline">
-                                            <!-- Dynamically generated -->
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--end About -->
-
-        <!-- start services -->
-        <section class="section service" id="services">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title padd-15">
-                        <h2>Tools & Utilities</h2>
-                    </div>
-                </div>
-                <div class="row" id="toolsContainer">
-                    <!-- Dynamically generated -->
-                </div>
-            </div>
-        </section>
-        <!-- end services -->
-
-        <!-- start portfolio -->
-        <section class="section portfolio" id="portfolio">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title padd-15">
-                        <h2>portfolio</h2>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="portfolio-heading padd-15">
-                        <h2>My projects:</h2>
-                    </div>
-                </div>
-                <div class="row" id="projectsContainer">
-                    <!-- Dynamically generated -->
-                </div>
-            </div>
-        </section>
-        <!-- end portfolio -->
-
-
-        <!-- start gallery -->
-        <section class="section portfolio" id="gallery">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title padd-15">
-                        <h2>Gallery</h2>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="portfolio-heading padd-15">
-                        <h2>Honors and commendations :</h2>
-                    </div>
-                </div>
-                <div class="row" id="galleryContainer">
-                    <!-- Dynamically generated -->
-                </div>
-            </div>
-        </section>
-        <!-- end gallery -->
-
-        <!-- strat contact -->
-        <section class="section contact" id="contact">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title padd-15">
-                        <h2>Contact Me</h2>
-                    </div>
-                </div>
-                <h3 class="contact-title padd-15">Have You Any Questions ?</h3>
-                <h4 class="contact-sub-title padd-15">I'M AT YOUR SERVICES</h4>
-                <div class="row" id="contactContainer">
-                    <!-- Dynamically generated -->
-                </div>
-            </div>
-        </section>
-        <!-- end contact -->
+  <section id="ai" class="section section-ai">
+    <div class="container">
+      <h2 class="section-title"><span>02</span> AI Capabilities</h2>
+      <div class="ai-grid" id="aiGrid"></div>
+      <div class="ai-tools">
+        <span class="muted">Daily tools</span>
+        <div class="chips" id="aiTools"></div>
+      </div>
     </div>
-</div>
+  </section>
 
-<!--end main -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>03</span> Tech Stack</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
 
-<!-- style switcher -->
-<div class="style-switcher">
-    <div class="style-switcher-toggler s-icon">
-        <i class="fas fa-cog fa-spin"></i>
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>04</span> Experience</h2>
+      <ol class="timeline" id="experienceList"></ol>
+      <h3 class="subhead">Education</h3>
+      <ol class="timeline" id="educationList"></ol>
     </div>
-    <div class="day-night s-icon">
-        <i class="fas"></i>
-    </div>
-    <div class="export-pdf s-icon" onclick="exportToPDF()" title="Export to PDF">
-        <i class="fas fa-file-pdf"></i>
-    </div>
-    <h4>Theme Colors</h4>
-    <div class="colors">
-        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-    </div>
-</div>
+  </section>
 
-<!-- Scripts -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"
-        integrity="sha512-3J8teBiHrSyaaRBajZyIEtpDsXdPq1gsznKWIVb5CnorQuFhjWGhWe54z8YNnHHr7MZuExb9m5kvf964HiT1Sw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>05</span> Projects</h2>
+      <div class="projects-grid" id="projectsGrid"></div>
+      <h3 class="subhead">Honors & Commendations</h3>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>06</span> Contact</h2>
+      <p class="lead">Have a project or a role in mind? I'd love to hear about it.</p>
+      <div class="contact-grid" id="contactGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="container" id="footer"></div></footer>
+
+<dialog id="lightbox" onclick="this.close()"><img alt=""></dialog>
+
+<!-- Print-only resume (PDF button) -->
+<article class="resume" id="resume"></article>
+
 <script src="js/config.js"></script>
 <script src="js/script.js"></script>
-<script src="js/style-switcher.js"></script>
-<script src="js/style-switcher.js"></script>
-
 </body>
-
 </html>

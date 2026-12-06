@@ -1,90 +1,92 @@
-const cvData = 
-{
+// Edit this file to update the CV. index.html + js/script.js render it.
+const cvData = {
   "personal": {
     "name": "Sina Fathi",
-    "title": "Web Developer",
-    "typingTitles": ["Web Developer", "BackEnd Developer"],
-    "logo": "Sina",
-    "logoInitial": "S",
-    "birthday": "21 Dec 2002",
-    "age": "23",
-    "city": "Tehran",
-    "degree": "MID-LEVEL",
+    "title": "Backend Engineer · DevOps · AI-Augmented Development",
+    "roles": ["Backend Developer", "DevOps Engineer", "AI-Augmented Engineer"],
+    "birthday": "2002-12-21",
+    "city": "Tehran, Iran",
+    "experienceYears": "5+",
+    "website": "https://sinafathi.ir",
     "github": "https://github.com/sharrpas",
     "email": "sinaf381@gmail.com",
     "phone": "+98 999 919 4404",
-    "telegram": "@sina_sharrpas",
+    "telegram": "sina_sharrpas",
     "profileImage": "images/me2.png",
-    "icon": "images/sin.svg",
-    "intro": "Passionate Backend Developer & DevOps Engineer with +6 years of experience building scalable web applications. Expert in Laravel, PHP, and modern DevOps practices, delivering robust solutions for startups and enterprises across diverse industries.",
-    "about": "I am a Laravel developer with 6 years of experience using PHP and Laravel. I specialize in creating web applications for a wide range of clients and businesses, utilizing the latest technologies and best practices to ensure that all my projects are of the highest quality. I have a strong understanding of the Laravel framework and how to leverage its features to create robust, efficient and secure applications and good knowledge of the MVC architecture and am also skilled in using databases and ORM tools. experienced in working with MySQL, HTML, JavaScript and CSS. I am passionate about creating powerful web applications that are user-friendly and have great performance. I strive to stay up-to-date with the latest trends and technologies in the web development industry, and I am always looking for opportunities to learn and grow"
+    "intro": "Backend & DevOps engineer with 5+ years building scalable web applications with Laravel, Laravel + Go and Laravel + Rust. I pair solid engineering fundamentals with modern AI-powered workflows to ship faster, cleaner and more reliable software.",
+    "about": "I build robust, efficient and secure backend systems for startups and enterprises across many industries. My core is PHP and Laravel — MVC, ORM, queues, caching and REST APIs — and I extend Laravel with Go and Rust for high-performance workloads. On the infrastructure side I run Docker, Nginx, Redis and Linux servers with CI/CD pipelines. I use AI tools like Claude Code, Cursor and GitHub Copilot every day for code generation, debugging, refactoring and architecture work — always reviewed with an engineer's eye for quality, tests and maintainability. I care about performance, clean code, and staying current with the industry."
   },
-  "skills": [
-    { "name": "PHP", "icon": "fab fa-php" },
-    { "name": "Laravel", "icon": "fab fa-laravel" },
-    { "name": "MySql", "icon": "fas fa-database" },
-    { "name": "PostgreSQL", "icon": "fas fa-database" },
-    { "name": "Livewire", "icon": "fas fa-bolt" },
-    { "name": "Tailwind", "icon": "fas fa-palette" },
-    { "name": "Rest API", "icon": "fas fa-code" },
-    { "name": "Docker", "icon": "fab fa-docker" },
-    { "name": "Git", "icon": "fab fa-git-alt" },
-    { "name": "Redis", "icon": "fas fa-server" },
-    { "name": "Nginx", "icon": "fas fa-server" },
-    { "name": "Linux", "icon": "fab fa-linux" }
+
+  "aiCapabilities": [
+    { "title": "AI-Powered Coding & Code Generation", "icon": "fa-wand-magic-sparkles", "text": "Generate features, tests and boilerplate with LLMs, then review and harden them for production." },
+    { "title": "AI-Assisted Debugging, Refactoring & Optimization", "icon": "fa-bug-slash", "text": "Trace bugs, refactor legacy code and tune performance faster with AI pair-programming." },
+    { "title": "AI-Driven Architecture & Problem Solving", "icon": "fa-diagram-project", "text": "Explore design trade-offs and system architecture with LLMs before committing to an approach." },
+    { "title": "LLM-Based Development Workflows", "icon": "fa-gears", "text": "Agentic coding loops, AI code review and automation built into the daily dev cycle." },
+    { "title": "Prompt Engineering", "icon": "fa-terminal", "text": "Structured prompts, context design and project instructions that get reliable, repeatable output." },
+    { "title": "Vibe Coding & Rapid Prototyping", "icon": "fa-bolt", "text": "Turn an idea into a working prototype in hours, then iterate it into a maintainable product." }
   ],
+  "aiTools": ["Claude Code", "Cursor", "GitHub Copilot", "ChatGPT"],
+
+  "skillGroups": [
+    { "name": "Languages & Frameworks", "icon": "fa-code", "items": ["PHP", "Laravel", "Laravel + Go", "Laravel + Rust", "Livewire", "REST API"] },
+    { "name": "Databases & Cache", "icon": "fa-database", "items": ["MySQL", "PostgreSQL", "Redis"] },
+    { "name": "DevOps & Infrastructure", "icon": "fa-server", "items": ["Docker", "Nginx", "Linux", "CI/CD", "Git"] },
+    { "name": "Frontend", "icon": "fa-palette", "items": ["Tailwind CSS", "Blade", "HTML", "CSS", "JavaScript"] },
+    { "name": "Practices", "icon": "fa-compass-drafting", "items": ["System Architecture", "MVC", "OOP", "SOLID", "TDD", "ORM"] }
+  ],
+
   "workExperience": [
-    {
-      "company": "GomJoo",
-      "logo": "images/gomjoo.png",
-      "position": "CTO",
-      "period": "2025 - now",
-      "description": "GomJoo is an innovative startup focused on reuniting people with their lost belongings. Through our user-friendly application, we provide a platform where individuals can report lost items and find items discovered by others, embodying our principle that 'Nothing remains ownerless.",
-      "responsibilities": [
-        "Led the technical strategy and development of the GomJoo application.",
-        "Architected a scalable and robust backend infrastructure to support a growing user base.",
-        "Oversaw the entire product lifecycle, from conception and design to deployment and maintenance."
-      ],
-      "technologies": ["CI/CD", "System Architecture", "Laravel", "MySQL", "Redis", "Docker", "Git", "Nginx"],
-      "link": "https://gomjoo.ir/"
-    },
     {
       "company": "Char-Choob",
       "logo": "images/charchoob.png",
       "position": "Back-End Developer / DevOps Engineer",
-      "period": "2025 - now",
-      "description": "The framework brand operates as a multifaceted platform in the fields of marketing, technology, education and media. This brand has defined its main goal as providing integrated solutions for business growth",
+      "period": "2025 - Present",
+      "description": "A multifaceted platform in marketing, technology, education and media, providing integrated solutions for business growth.",
       "responsibilities": [
-        "Backend development of the char-choob automation",
-        "build the char-choob server infrastructure"
+        "Backend development of the Char-Choob automation platform",
+        "Built the Char-Choob server infrastructure"
       ],
-      "technologies": ["Laravel", "Crawler", "Mysql", "DevOps", "Redis", "Docker"],
+      "technologies": ["Laravel", "Crawler", "MySQL", "DevOps", "Redis", "Docker"],
       "link": "https://char-choob.com/"
+    },
+    {
+      "company": "GomJoo",
+      "logo": "images/gomjoo.png",
+      "position": "CTO",
+      "period": "2025 - 2026",
+      "description": "A startup reuniting people with their lost belongings — report lost items and find items discovered by others. \"Nothing remains ownerless.\"",
+      "responsibilities": [
+        "Led the technical strategy and development of the GomJoo application",
+        "Architected a scalable, robust backend infrastructure for a growing user base",
+        "Owned the full product lifecycle from conception and design to deployment and maintenance"
+      ],
+      "technologies": ["CI/CD", "System Architecture", "Laravel", "MySQL", "Redis", "Docker", "Git", "Nginx"],
+      "link": "https://gomjoo.ir/"
     },
     {
       "company": "OVERLORD",
       "logo": "images/ovld.jpg",
       "position": "Back-End Developer",
       "period": "2024 - 2025",
-      "description": "Overlord services include top-tier IT Solutions, robust Security Solutions, Software Development, Startup Acceleration, and Management",
+      "description": "IT and security solutions, software development, startup acceleration and management.",
       "responsibilities": [
-        "Backend development of the Wininmin project, which was an exchange startup",
-        "Development of Urplaza project for Canadian municipality - https://urplaza.ca"
+        "Backend development of Wininmin, an exchange startup",
+        "Development of Urplaza for a Canadian municipality (urplaza.ca)"
       ],
-      "technologies": ["laravel", "postgresql", "mysql", "sql", "redis", "mvc"],
+      "technologies": ["Laravel", "PostgreSQL", "MySQL", "Redis", "MVC"],
       "link": "https://overlord.team/"
     },
     {
       "company": "Sahda",
       "logo": "images/sahda.png",
       "position": "Back-End Developer",
-      "period": "2024 - 2024",
-      "description": "Sahda system is aimed at health and creating an intelligent treatment process alongside users to provide or receive medical services without worry. Sahda acts as a solid bridge in establishing communication between patients and doctors.",
+      "period": "2024",
+      "description": "A healthcare platform building an intelligent treatment process and bridging communication between patients and doctors.",
       "responsibilities": [
-        "Develop the patient's backend with company precedence",
-        "Configure and migrate a part of the database structure"
+        "Developed the patient-side backend",
+        "Configured and migrated part of the database structure"
       ],
-      "technologies": ["laravel", "postgresql", "mysql", "sql", "redis", "mvc"],
+      "technologies": ["Laravel", "PostgreSQL", "MySQL", "Redis", "MVC"],
       "link": "https://sahda.ir/"
     },
     {
@@ -92,12 +94,12 @@ const cvData =
       "logo": "images/kubak.png",
       "position": "Back-End Developer",
       "period": "2022 - 2023",
-      "description": "Kubak (kurd bazergan karzan) kubak.co. Kubak is a leading company in the field of software infrastructure development. Which has several applications in the field of web, mobile and enterprise products.",
+      "description": "A software infrastructure company with web, mobile and enterprise products.",
       "responsibilities": [
-        "Develop the Transportation system in accordance with the company's priorities",
-        "Develop areas pointing system for servants"
+        "Developed the transportation system",
+        "Developed an area-based points system for service staff"
       ],
-      "technologies": ["laravel", "redis", "mysql", "docker", "nginx", "mvc", "tdd"],
+      "technologies": ["Laravel", "Redis", "MySQL", "Docker", "Nginx", "MVC", "TDD"],
       "link": "https://www.kubak.co/"
     },
     {
@@ -105,141 +107,60 @@ const cvData =
       "logo": "images/adib.png",
       "position": "Back-End Developer",
       "period": "2021 - 2022",
-      "description": "ADIB IT company operates in two sectors, hardware and software. This company started its professional activity in 2001. ADIB IT company specialized department with more than 20 years of experience in various IT fields such as website design, site support and SEO, Android and IOS application design, network setup and support.",
+      "description": "An IT company (since 2001) covering web design, SEO, mobile apps and network services.",
       "responsibilities": [
-        "Development of the company's current projects in the technical team",
-        "Increasing SEO exploitation of the company's main website in laravel blade"
+        "Developed the company's ongoing projects within the technical team",
+        "Improved SEO of the company's main Laravel Blade website"
       ],
-      "technologies": ["laravel", "mysql", "mvc", "blade", "html", "css"],
+      "technologies": ["Laravel", "MySQL", "MVC", "Blade", "HTML", "CSS"],
       "link": "https://adib-it.com/"
     }
   ],
+
   "education": [
     {
-      "institution": "Shahid Yazdanpanah University",
+      "institution": "University of Kurdistan",
       "logo": "images/university.svg",
       "degree": "Computer Software Engineering",
-      "period": "2021 - now"
+      "period": "2021 - 2025"
     }
   ],
-  "tools": [
-    {
-      "name": "Docker",
-      "icon": "images/docker-svgrepo-com.svg",
-      "description": "Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly."
-    },
-    {
-      "name": "Git",
-      "icon": "images/git-svgrepo-com.svg",
-      "description": "As you learn Git, try to clear your mind of the things you may know about other VCSs, such as CVS, Subversion or Perforce — doing so will help you avoid subtle confusion when using the tool."
-    },
-    {
-      "name": "Redis",
-      "icon": "images/redis-logo-svgrepo-com.svg",
-      "description": "Redis is an open source (BSD licensed), in-memory data structure store used as a database, cache, message broker, and streaming engine."
-    },
-    {
-      "name": "Livewire",
-      "icon": "images/livewire.png",
-      "description": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs."
-    },
-    {
-      "name": "Tailwind css",
-      "icon": "images/tailwind.png",
-      "description": "A utility-first CSS framework packed with classes like flex, pt-4, text-center and rotate-90 that can be composed to build any design, directly in your markup."
-    },
-    {
-      "name": "Nginx",
-      "icon": "images/nginx.png",
-      "description": "nginx is open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more. It started out as a web server."
-    },
-    {
-      "name": "MVC",
-      "icon": "images/architecture.svg",
-      "description": "MVC (Model-View-Controller) is a pattern in software design commonly used to implement user interfaces, data, and controlling logic. This \"separation of concerns\" provides for a better division of labor and improved maintenance."
-    },
-    {
-      "name": "TDD",
-      "icon": "images/architecture.svg",
-      "description": "The TDD full form is Test-driven development. The simple concept of TDD is to write and correct the failed tests before writing new code (before development). This helps to avoid duplication of code as we write a small amount of code at a time in order to pass tests."
-    },
-    {
-      "name": "SOLID",
-      "icon": "images/architecture.svg",
-      "description": "In software engineering, SOLID is a mnemonic acronym for five design principles intended to make object-oriented designs more understandable, flexible, and maintainable."
-    },
-    {
-      "name": "OOP",
-      "icon": "images/architecture.svg",
-      "description": "Object-oriented programming (OOP) is a computer programming model that organizes software design around data, or objects, rather than functions and logic."
-    },
-    {
-      "name": "ORM",
-      "icon": "images/architecture.svg",
-      "description": "The Eloquent ORM included with Laravel provides a beautiful, simple ActiveRecord implementation for working with your database."
-    },
-    {
-      "name": "Linux",
-      "icon": "images/linux-svgrepo-com.svg",
-      "description": "Linux® is an open source operating system (OS). An operating system is the software that directly manages a system's hardware and resources, like CPU, memory, and storage."
-    }
-  ],
+
   "projects": [
     {
-      "name": "Pool Gym",
+      "name": "Char-Choob",
+      "image": "images/charchoob.png",
+      "description": "Marketing, technology, education and media platform — backend automation and the full server infrastructure.",
+      "technologies": ["Laravel", "Crawler", "Redis", "Docker"],
+      "links": [
+        { "text": "Website", "url": "https://char-choob.com/" }
+      ]
+    },
+    {
+      "name": "PMAgate",
+      "icon": "fa-shield-halved",
+      "description": "One-command MySQL + phpMyAdmin + Nginx installer for Ubuntu with token-based access that expires after 1 hour, auto-generated passwords and automatic rollback.",
+      "technologies": ["Bash", "MySQL", "phpMyAdmin", "Nginx", "Security"],
+      "links": [
+        { "text": "GitHub", "url": "https://github.com/sharrpas/pmagate" }
+      ]
+    },
+    {
+      "name": "Qball",
       "image": "images/bili-right.jpg",
+      "description": "Management platform for billiard clubs.",
+      "technologies": ["Laravel", "PHP", "MySQL"],
       "links": [
-        { "text": "Qball", "url": "https://qball.ir/managers" },
-        { "text": "GIT", "url": "https://github.com/sharrpas/pool" }
-      ]
-    },
-    {
-      "name": "Store",
-      "image": "images/blog.svg",
-      "links": [
-        { "text": "GIT", "url": "https://github.com/sharrpas/store" }
+        { "text": "Live", "url": "https://qball.ir/managers" },
+        { "text": "GitHub", "url": "https://github.com/sharrpas/pool" }
       ]
     }
   ],
-  "gallery": [
-    {
-      "id": "image_gallery_1",
-      "image": "images/gallery/CamScanner 10-06-2023 11.03_1.jpg",
-      "link": null
-    },
-    {
-      "id": "image_gallery_2",
-      "image": "images/gallery/CamScanner 10-06-2023 11.03_2.jpg",
-      "link": null
-    },
-    {
-      "id": "image_gallery_3",
-      "image": "images/gallery/CamScanner 10-06-2023 11.03_3.jpg",
-      "link": null
-    },
-    {
-      "id": "image_gallery_4",
-      "image": "images/gallery/CamScanner 10-06-2023 11.03_4.jpg",
-      "link": null
-    },
-    {
-      "id": "image_gallery_5",
-      "image": "images/gallery/1697107487730.jpg",
-      "link": "https://www.instagram.com/p/Cxs6cHxIJ8-/?igshid=YTUzYTFiZDMwYg=="
-    }
-  ],
-  "navigation": [
-    { "label": "Home", "icon": "fa-home", "href": "#home" },
-    { "label": "About", "icon": "fa-user", "href": "#about" },
-    { "label": "Tools & Utilities", "icon": "fa-list", "href": "#services" },
-    { "label": "Portfolio", "icon": "fa-briefcase", "href": "#portfolio" },
-    { "label": "Contact", "icon": "fa-comments", "href": "#contact" }
-  ],
-  "theme": {
-    "defaultColor": "color-1",
-    "defaultMode": "dark",
-    "colors": ["color-1", "color-2", "color-3", "color-4", "color-5"]
-  }
-}
 
-;
+  "gallery": [
+    { "title": "3rd Place — 1st ACM Student Coding Competition, Kurdistan Province", "year": "2021", "image": "images/gallery/CamScanner 10-06-2023 11.03_2.jpg" },
+    { "title": "5th Place Nationally — Windows Programming / Algorithmic Thinking, Student Research Festival", "year": "2021", "image": "images/gallery/CamScanner 10-06-2023 11.03_4.jpg" },
+    { "title": "Participant — ICT Challenge 7, Sharif University of Technology", "year": "2022", "image": "images/gallery/CamScanner 10-06-2023 11.03_3.jpg" },
+    { "title": "Award — CHP Show, Sulaymaniyah", "year": "2023", "image": "images/gallery/1697107487730.jpg", "link": "https://www.instagram.com/p/Cxs6cHxIJ8-/" }
+  ]
+};
