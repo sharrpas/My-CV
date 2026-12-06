@@ -12,7 +12,8 @@ const cvData = {
     "email": "sinaf381@gmail.com",
     "phone": "+98 999 919 4404",
     "telegram": "sina_sharrpas",
-    "profileImage": "images/me2.png",
+    "profileImage": "images/main-day.jpg",
+    "profileImageDark": "images/main-night.jpg",
     "intro": "Backend & DevOps engineer with 5+ years building scalable web applications with Laravel, Laravel + Go and Laravel + Rust. I pair solid engineering fundamentals with modern AI-powered workflows to ship faster, cleaner and more reliable software.",
     "about": "I build robust, efficient and secure backend systems for startups and enterprises across many industries. My core is PHP and Laravel — MVC, ORM, queues, caching and REST APIs — and I extend Laravel with Go and Rust for high-performance workloads. On the infrastructure side I run Docker, Nginx, Redis and Linux servers with CI/CD pipelines. I use AI tools like Claude Code, Cursor and GitHub Copilot every day for code generation, debugging, refactoring and architecture work — always reviewed with an engineer's eye for quality, tests and maintainability. I care about performance, clean code, and staying current with the industry."
   },

@@ -14,7 +14,6 @@ $('heroTitle').textContent = p.title;
 $('heroRoles').innerHTML = p.roles.map(r => `<span>${r}</span>`).join('');
 $('heroIntro').textContent = p.intro;
 $('heroGithub').href = p.github;
-$('heroPhoto').src = p.profileImage;
 $('heroStats').innerHTML = [
   [p.experienceYears, 'Years experience'],
   [d.workExperience.length, 'Companies'],
@@ -138,11 +137,19 @@ $('resume').innerHTML = `
     <div class="r-row"><span>${g.title}</span><span>${g.year}</span></div>`).join(''))}`;
 
 // Theme toggle (dark/light, remembered per browser)
+const darkMQ = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => {
+  const t = document.documentElement.dataset.theme;
+  return t ? t === 'dark' : darkMQ.matches;
+};
+const syncPhoto = () => { $('heroPhoto').src = isDark() ? p.profileImageDark : p.profileImage; };
+syncPhoto();
+darkMQ.addEventListener('change', syncPhoto);
 $('themeToggle').onclick = () => {
   const root = document.documentElement;
-  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  root.dataset.theme = dark ? 'light' : 'dark';
+  root.dataset.theme = isDark() ? 'light' : 'dark';
   try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  syncPhoto();
 };
 
 // Highlight current section in nav
